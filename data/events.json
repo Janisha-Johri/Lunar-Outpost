@@ -3,6 +3,30 @@
  "events": [
   {
    "type": "CME",
+   "classType": "404 km/s",
+   "date": "2026-11-29",
+   "intensity": 1
+  },
+  {
+   "type": "CME",
+   "classType": "460 km/s",
+   "date": "2026-11-29",
+   "intensity": 1
+  },
+  {
+   "type": "CME",
+   "classType": "430 km/s",
+   "date": "2026-11-29",
+   "intensity": 1
+  },
+  {
+   "type": "CME",
+   "classType": "375 km/s",
+   "date": "2026-11-29",
+   "intensity": 1
+  },
+  {
+   "type": "CME",
    "classType": "827 km/s",
    "date": "2026-11-28",
    "intensity": 2
@@ -215,30 +239,6 @@
    "type": "CME",
    "classType": "377 km/s",
    "date": "2026-11-24",
-   "intensity": 1
-  },
-  {
-   "type": "CME",
-   "classType": "678 km/s",
-   "date": "2026-11-22",
-   "intensity": 2
-  },
-  {
-   "type": "CME",
-   "classType": "674 km/s",
-   "date": "2026-11-22",
-   "intensity": 2
-  },
-  {
-   "type": "CME",
-   "classType": "328 km/s",
-   "date": "2026-11-21",
-   "intensity": 1
-  },
-  {
-   "type": "CME",
-   "classType": "209 km/s",
-   "date": "2026-11-21",
    "intensity": 1
   }
  ]
