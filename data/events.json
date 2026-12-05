@@ -3,6 +3,18 @@
  "events": [
   {
    "type": "CME",
+   "classType": "703 km/s",
+   "date": "2026-12-05",
+   "intensity": 2
+  },
+  {
+   "type": "CME",
+   "classType": "936 km/s",
+   "date": "2026-12-05",
+   "intensity": 2
+  },
+  {
+   "type": "CME",
    "classType": "467 km/s",
    "date": "2026-12-04",
    "intensity": 1
@@ -228,18 +240,6 @@
    "classType": "829 km/s",
    "date": "2026-11-26",
    "intensity": 2
-  },
-  {
-   "type": "CME",
-   "classType": "317 km/s",
-   "date": "2026-11-26",
-   "intensity": 1
-  },
-  {
-   "type": "CME",
-   "classType": "372 km/s",
-   "date": "2026-11-26",
-   "intensity": 1
   }
  ]
 }
