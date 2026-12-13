@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "events": [
   {
    "type": "CME",
    "classType": "673 km/s",
+   "date": "2026-12-12",
+   "intensity": 2
+  },
+  {
+   "type": "CME",
+   "classType": "603 km/s",
    "date": "2026-12-12",
    "intensity": 2
   },
@@ -234,12 +240,6 @@
    "classType": "587 km/s",
    "date": "2026-11-27",
    "intensity": 2
-  },
-  {
-   "type": "CME",
-   "classType": "427 km/s",
-   "date": "2026-11-27",
-   "intensity": 1
   }
  ]
 }
