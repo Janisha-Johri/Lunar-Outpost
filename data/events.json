@@ -9,6 +9,18 @@
   },
   {
    "type": "CME",
+   "classType": "344 km/s",
+   "date": "2026-12-19",
+   "intensity": 1
+  },
+  {
+   "type": "CME",
+   "classType": "250 km/s",
+   "date": "2026-12-19",
+   "intensity": 1
+  },
+  {
+   "type": "CME",
    "classType": "349 km/s",
    "date": "2026-12-18",
    "intensity": 1
@@ -227,18 +239,6 @@
    "type": "CME",
    "classType": "327 km/s",
    "date": "2026-12-02",
-   "intensity": 1
-  },
-  {
-   "type": "CME",
-   "classType": "268 km/s",
-   "date": "2026-12-02",
-   "intensity": 1
-  },
-  {
-   "type": "CME",
-   "classType": "471 km/s",
-   "date": "2026-12-01",
    "intensity": 1
   }
  ]
